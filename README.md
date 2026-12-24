@@ -40,7 +40,7 @@ Instead of a traditional portfolio layout, this project recreates the feel of a 
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the Repository
 
@@ -84,7 +84,7 @@ This project gave me an opportunity to work beyond conventional page-based layou
 
 ## 👨‍💻 About Me
 
-I'm **Aaditya Aggarwal**, a Computer Science undergraduate interested in software engineering, web development and building practical technology solutions.
+A Computer Science undergraduate interested in software engineering, web development and building practical technology solutions.
 
 I enjoy understanding how things work, experimenting with new technologies and developing applications that solve real problems. My experience includes working on web development projects, collaborating with teams and taking ideas from development to deployment.
 
